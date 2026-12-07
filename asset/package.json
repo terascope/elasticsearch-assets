@@ -18,12 +18,12 @@
         "test": "pnpm --cwd ../ test"
     },
     "dependencies": {
-        "@terascope/core-utils": "2.26.1",
-        "@terascope/data-mate": "2.29.1",
-        "@terascope/elasticsearch-api": "5.27.1",
+        "@terascope/core-utils": "2.26.2",
+        "@terascope/data-mate": "2.29.2",
+        "@terascope/elasticsearch-api": "5.27.2",
         "@terascope/elasticsearch-asset-apis": "workspace:~",
-        "@terascope/job-components": "2.28.1",
-        "@terascope/teraslice-state-storage": "2.27.1",
+        "@terascope/job-components": "2.28.2",
+        "@terascope/teraslice-state-storage": "2.27.2",
         "datemath-parser": "~1.0.6",
         "got": "~15.1.0",
         "moment": "~2.31.0"
