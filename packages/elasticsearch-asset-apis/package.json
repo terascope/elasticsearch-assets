@@ -35,7 +35,7 @@
         "moment": "~2.31.0"
     },
     "devDependencies": {
-        "@terascope/scripts": "2.34.2",
+        "@terascope/scripts": "2.35.1",
         "@terascope/types": "2.23.1",
         "@types/node": "~26.6.11",
         "jest": "~30.5.2"
