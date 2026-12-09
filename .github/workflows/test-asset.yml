@@ -39,7 +39,7 @@ jobs:
         run: echo "TERASLICE_CLI_VERSION=$TERASLICE_CLI_VERSION" >> $GITHUB_OUTPUT
 
   check-docker-limit-before:
-    uses: terascope/workflows/.github/workflows/check-docker-limit.yml@3f364813e02f0a42f32f67bb356873f13c756db0
+    uses: terascope/workflows/.github/workflows/check-docker-limit.yml@d2fb50ced41c4ec099a55ccf1f0c23e04ad3ba42
     permissions:
       contents: read
     secrets:
@@ -48,7 +48,7 @@ jobs:
 
   cache-docker-images:
     needs: check-docker-limit-before
-    uses: terascope/workflows/.github/workflows/cache-docker-images.yml@3f364813e02f0a42f32f67bb356873f13c756db0
+    uses: terascope/workflows/.github/workflows/cache-docker-images.yml@d2fb50ced41c4ec099a55ccf1f0c23e04ad3ba42
     permissions:
       contents: read
     secrets:
@@ -402,7 +402,7 @@ jobs:
   check-docker-limit-after:
     needs: [test-elasticsearch-assets, test-elasticsearch-assets-encrypted, test-e2e]
     if: always()
-    uses: terascope/workflows/.github/workflows/check-docker-limit.yml@3f364813e02f0a42f32f67bb356873f13c756db0
+    uses: terascope/workflows/.github/workflows/check-docker-limit.yml@d2fb50ced41c4ec099a55ccf1f0c23e04ad3ba42
     permissions:
       contents: read
     secrets:
