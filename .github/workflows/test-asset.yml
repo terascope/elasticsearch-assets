@@ -39,7 +39,7 @@ jobs:
         run: echo "TERASLICE_CLI_VERSION=$TERASLICE_CLI_VERSION" >> $GITHUB_OUTPUT
 
   check-docker-limit-before:
-    uses: terascope/workflows/.github/workflows/check-docker-limit.yml@1a5d64fcdb79d88443f0eb9468a9bd8117cc4bea
+    uses: terascope/workflows/.github/workflows/check-docker-limit.yml@3f364813e02f0a42f32f67bb356873f13c756db0
     permissions:
       contents: read
     secrets:
@@ -48,7 +48,7 @@ jobs:
 
   cache-docker-images:
     needs: check-docker-limit-before
-    uses: terascope/workflows/.github/workflows/cache-docker-images.yml@1a5d64fcdb79d88443f0eb9468a9bd8117cc4bea
+    uses: terascope/workflows/.github/workflows/cache-docker-images.yml@3f364813e02f0a42f32f67bb356873f13c756db0
     permissions:
       contents: read
     secrets:
@@ -63,7 +63,7 @@ jobs:
     strategy:
       matrix:
         # NOTE: Hard Coded Node Version array, should match array in build-and-publish-asset.yml
-        node-version: [24, 26]
+        node-version: [22, 24, 26]
     steps:
       - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
         with:
@@ -116,7 +116,7 @@ jobs:
       fail-fast: false
       matrix:
         # NOTE: Hard Coded Node Version array, should match array in build-and-publish-asset.yml
-        node-version: [24, 26]
+        node-version: [22, 24, 26]
         search-version: [opensearch1, opensearch2, opensearch3]
     steps:
       - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
@@ -186,7 +186,7 @@ jobs:
       fail-fast: false
       matrix:
         # NOTE: Hard Coded Node Version array, should match array in build-and-publish-asset.yml
-        node-version: [24, 26]
+        node-version: [22, 24, 26]
     steps:
       - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
         with:
@@ -254,12 +254,15 @@ jobs:
       contents: read
     env:
       NODE_OPTIONS: "--max-old-space-size=4096"
+      # JSON map of node major version to a teraslice docker image tarball artifact url
+      # Used for node versions without a published teraslice image, remove once one is released
+      TERASLICE_IMAGE_ARTIFACTS: '{"26": "https://github.com/terascope/teraslice/actions/runs/48117030040/artifacts/16194017668"}'
     strategy:
        # opensearch is finiky, keep testing others if it fails
       fail-fast: false
       matrix:
         # NOTE: Hard Coded Node Version array, should match array in build-and-publish-asset.yml
-        node-version: [24, 26]
+        node-version: [22, 24, 26]
     steps:
       - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
         with:
@@ -301,6 +304,32 @@ jobs:
 
       - name: Install teraslice-cli
         run: npm install -g teraslice-cli
+
+      - name: Load Teraslice image from artifact
+        if: fromJSON(env.TERASLICE_IMAGE_ARTIFACTS)[format('{0}', matrix.node-version)]
+        env:
+          ARTIFACT_URL: ${{ fromJSON(env.TERASLICE_IMAGE_ARTIFACTS)[format('{0}', matrix.node-version)] }}
+          TOKEN: ${{ secrets.TERASLICE_IMAGE_ARTIFACT_TOKEN || secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [[ ! "$ARTIFACT_URL" =~ ^https://github\.com/([^/]+/[^/]+)/actions/runs/[0-9]+/artifacts/([0-9]+)$ ]]; then
+            echo "::error::Invalid teraslice image artifact url: $ARTIFACT_URL"
+            exit 1
+          fi
+          ARTIFACT_DIR="$RUNNER_TEMP/teraslice-image"
+          mkdir -p "$ARTIFACT_DIR"
+          curl -fsSL -H "Authorization: Bearer $TOKEN" \
+            "https://api.github.com/repos/${BASH_REMATCH[1]}/actions/artifacts/${BASH_REMATCH[2]}/zip" \
+            -o "$ARTIFACT_DIR/artifact.zip"
+          unzip -q "$ARTIFACT_DIR/artifact.zip" -d "$ARTIFACT_DIR"
+          TARBALL=$(find "$ARTIFACT_DIR" -name '*.tar' | head -n 1)
+          IMAGE=$(docker load -i "$TARBALL" | sed -n 's/^Loaded image: //p' | head -n 1)
+          if [[ -z "$IMAGE" ]]; then
+            echo "::error::No tagged image found in $TARBALL"
+            exit 1
+          fi
+          echo "Using teraslice image $IMAGE"
+          echo "TERASLICE_IMAGE=$IMAGE" >> "$GITHUB_ENV"
 
       - name: Test e2e
         env:
@@ -373,7 +402,7 @@ jobs:
   check-docker-limit-after:
     needs: [test-elasticsearch-assets, test-elasticsearch-assets-encrypted, test-e2e]
     if: always()
-    uses: terascope/workflows/.github/workflows/check-docker-limit.yml@1a5d64fcdb79d88443f0eb9468a9bd8117cc4bea
+    uses: terascope/workflows/.github/workflows/check-docker-limit.yml@3f364813e02f0a42f32f67bb356873f13c756db0
     permissions:
       contents: read
     secrets:
