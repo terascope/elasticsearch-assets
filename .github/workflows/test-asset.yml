@@ -255,8 +255,9 @@ jobs:
     env:
       NODE_OPTIONS: "--max-old-space-size=4096"
       # JSON map of node major version to a teraslice docker image tarball artifact url
-      # Used for node versions without a published teraslice image, remove once one is released
-      TERASLICE_IMAGE_ARTIFACTS: '{"26": "https://github.com/terascope/teraslice/actions/runs/48117030040/artifacts/16194017668"}'
+      # Used for node versions without a published teraslice image
+      # If set this will trigger `Load Teraslice image from artifact` step below
+      TERASLICE_IMAGE_ARTIFACTS: '{}' # '{"26": "https://github.com/terascope/teraslice/actions/runs/48117030040/artifacts/16194017668"}'
     strategy:
        # opensearch is finiky, keep testing others if it fails
       fail-fast: false
@@ -306,9 +307,10 @@ jobs:
         run: npm install -g teraslice-cli
 
       - name: Load Teraslice image from artifact
-        if: fromJSON(env.TERASLICE_IMAGE_ARTIFACTS)[format('{0}', matrix.node-version)]
+        # Run only if TERASLICE_IMAGE_ARTIFACTS is set above
+        if: fromJSON(env.TERASLICE_IMAGE_ARTIFACTS || '{}')[format('{0}', matrix.node-version)]
         env:
-          ARTIFACT_URL: ${{ fromJSON(env.TERASLICE_IMAGE_ARTIFACTS)[format('{0}', matrix.node-version)] }}
+          ARTIFACT_URL: ${{ fromJSON(env.TERASLICE_IMAGE_ARTIFACTS || '{}')[format('{0}', matrix.node-version)] }}
           TOKEN: ${{ secrets.TERASLICE_IMAGE_ARTIFACT_TOKEN || secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
