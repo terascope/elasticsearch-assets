@@ -1,7 +1,7 @@
 {
     "name": "elasticsearch-asset-bundle",
     "displayName": "Elasticsearch Asset Bundle",
-    "version": "5.4.0",
+    "version": "5.5.0",
     "private": true,
     "description": "bundle of processors for teraslice",
     "homepage": "https://github.com/terascope/elasticsearch-assets#readme",
@@ -72,7 +72,7 @@
     },
     "packageManager": "pnpm@12.4.1",
     "engines": {
-        "node": ">=22.21.1",
+        "node": ">=24.24.0",
         "pnpm": ">=12.4.1"
     },
     "documentation": "https://terascope.github.io/elasticsearch-assets",

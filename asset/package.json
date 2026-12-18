@@ -1,7 +1,7 @@
 {
     "name": "elasticsearch-assets",
     "displayName": "Asset",
-    "version": "5.4.0",
+    "version": "5.5.0",
     "private": true,
     "description": "Teraslice asset for elasticsearch operations",
     "license": "MIT",
@@ -29,7 +29,7 @@
         "moment": "~2.31.0"
     },
     "engines": {
-        "node": ">=22.21.1",
+        "node": ">=24.24.0",
         "pnpm": ">=12.4.1"
     },
     "terascope": {}
