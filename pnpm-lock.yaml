@@ -170,32 +170,32 @@ importers:
         specifier: ^30.5.2
         version: 30.5.2(supports-color@8.1.1)
       '@terascope/core-utils':
-        specifier: 2.28.0
-        version: 2.28.0(supports-color@8.1.1)
+        specifier: 2.28.1
+        version: 2.28.1(supports-color@8.1.1)
       '@terascope/data-types':
-        specifier: 2.28.0
-        version: 2.28.0(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+        specifier: 2.28.1
+        version: 2.28.1(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       '@terascope/elasticsearch-api':
-        specifier: 5.29.0
-        version: 5.29.0(supports-color@8.1.1)
+        specifier: 5.29.1
+        version: 5.29.1(supports-color@8.1.1)
       '@terascope/elasticsearch-asset-apis':
         specifier: workspace:~
         version: link:packages/elasticsearch-asset-apis
       '@terascope/eslint-config':
-        specifier: ~1.6.0
-        version: 1.6.0(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)
+        specifier: ~1.6.1
+        version: 1.6.1(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)
       '@terascope/job-components':
-        specifier: 2.30.0
-        version: 2.30.0(supports-color@8.1.1)
+        specifier: 2.30.1
+        version: 2.30.1(supports-color@8.1.1)
       '@terascope/opensearch-client':
-        specifier: 2.28.0
-        version: 2.28.0(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+        specifier: 2.28.1
+        version: 2.28.1(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       '@terascope/scripts':
-        specifier: 2.36.0
-        version: 2.36.0(supports-color@8.1.1)(typescript@6.0.3)
+        specifier: 2.36.1
+        version: 2.36.1(supports-color@8.1.1)(typescript@6.0.3)
       '@terascope/teraslice-state-storage':
-        specifier: 2.29.0
-        version: 2.29.0(supports-color@8.1.1)
+        specifier: 2.29.1
+        version: 2.29.1(supports-color@8.1.1)
       '@terascope/types':
         specifier: 2.25.0
         version: 2.25.0
@@ -236,11 +236,11 @@ importers:
         specifier: ~7.8.6
         version: 7.8.6
       teraslice-client-js:
-        specifier: ~2.28.0
-        version: 2.28.0(supports-color@8.1.1)
+        specifier: ~2.28.1
+        version: 2.28.1(supports-color@8.1.1)
       teraslice-test-harness:
-        specifier: 2.31.0
-        version: 2.31.0(supports-color@8.1.1)
+        specifier: 2.31.1
+        version: 2.31.1(supports-color@8.1.1)
       ts-jest:
         specifier: ~29.4.15
         version: 29.4.15(@babel/core@7.29.7(supports-color@8.1.1))(@jest/transform@30.5.1(supports-color@8.1.1))(@jest/types@30.5.1)(babel-jest@30.5.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(jest-util@30.5.1)(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(typescript@6.0.3)
@@ -254,23 +254,23 @@ importers:
   asset:
     dependencies:
       '@terascope/core-utils':
-        specifier: 2.28.0
-        version: 2.28.0(supports-color@8.1.1)
+        specifier: 2.28.1
+        version: 2.28.1(supports-color@8.1.1)
       '@terascope/data-mate':
-        specifier: 2.31.0
-        version: 2.31.0(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+        specifier: 2.31.1
+        version: 2.31.1(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       '@terascope/elasticsearch-api':
-        specifier: 5.29.0
-        version: 5.29.0(supports-color@8.1.1)
+        specifier: 5.29.1
+        version: 5.29.1(supports-color@8.1.1)
       '@terascope/elasticsearch-asset-apis':
         specifier: workspace:~
         version: link:../packages/elasticsearch-asset-apis
       '@terascope/job-components':
-        specifier: 2.30.0
-        version: 2.30.0(supports-color@8.1.1)
+        specifier: 2.30.1
+        version: 2.30.1(supports-color@8.1.1)
       '@terascope/teraslice-state-storage':
-        specifier: 2.29.0
-        version: 2.29.0(supports-color@8.1.1)
+        specifier: 2.29.1
+        version: 2.29.1(supports-color@8.1.1)
       datemath-parser:
         specifier: ~1.0.6
         version: 1.0.6
@@ -284,20 +284,20 @@ importers:
   packages/elasticsearch-asset-apis:
     dependencies:
       '@terascope/core-utils':
-        specifier: 2.28.0
-        version: 2.28.0(supports-color@8.1.1)
+        specifier: 2.28.1
+        version: 2.28.1(supports-color@8.1.1)
       '@terascope/data-mate':
-        specifier: 2.31.0
-        version: 2.31.0(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+        specifier: 2.31.1
+        version: 2.31.1(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       '@terascope/data-types':
-        specifier: 2.28.0
-        version: 2.28.0(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+        specifier: 2.28.1
+        version: 2.28.1(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       '@terascope/elasticsearch-api':
-        specifier: 5.29.0
-        version: 5.29.0(supports-color@8.1.1)
+        specifier: 5.29.1
+        version: 5.29.1(supports-color@8.1.1)
       '@terascope/geo-utils':
-        specifier: 2.28.0
-        version: 2.28.0(supports-color@8.1.1)
+        specifier: 2.28.1
+        version: 2.28.1(supports-color@8.1.1)
       datemath-parser:
         specifier: ~1.0.6
         version: 1.0.6
@@ -309,8 +309,8 @@ importers:
         version: 2.31.0
     devDependencies:
       '@terascope/scripts':
-        specifier: 2.36.0
-        version: 2.36.0(supports-color@8.1.1)(typescript@6.0.3)
+        specifier: 2.36.1
+        version: 2.36.1(supports-color@8.1.1)(typescript@6.0.3)
       '@terascope/types':
         specifier: 2.25.0
         version: 2.25.0
@@ -602,6 +602,10 @@ packages:
 
   '@eslint/eslintrc@3.3.5':
     resolution: {integrity: sha512-4IlJx0X0qftVsN5E+/vGujTRIFtwuLbNsVUe7TO6zYPDR1O6nFwvwhIKEKSrl6dZchmYBITazxKoUYOjdtjlRg==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+
+  '@eslint/eslintrc@3.3.7':
+    resolution: {integrity: sha512-F42g89Qd5oAWtp0k0nnSrjziAKza7w8SVT4mStc18LZMaRb4J1HQAHLCalEtDCxrTuksx7NU9qsmeLwpOfPqWw==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
   '@eslint/js@9.39.4':
@@ -1000,29 +1004,29 @@ packages:
     peerDependencies:
       eslint: ^9.0.0 || ^10.0.0
 
-  '@terascope/core-utils@2.28.0':
-    resolution: {integrity: sha512-ioxl9WJcdItj9kup0ufFY5r/HA/lDFfQKD2doqLBUDqRbmjDxtDCZPoyvkYBmGnqaIHRkesudmxMeF9kwWWl/w==}
+  '@terascope/core-utils@2.28.1':
+    resolution: {integrity: sha512-om90epeePKN9EY02FK9hENt/SP2EFulAbvTDVM8qyjpN+calyw7F0+DRqqYlxp1Rkym1vilaVyLMJVmsVO+awA==}
     engines: {node: '>=22.0.0', pnpm: '>=12.3.4'}
 
-  '@terascope/data-mate@2.31.0':
-    resolution: {integrity: sha512-3ZhhDpPRxXhVOPH0I//vxYG/5aMVtRgt9pzkuNPSAr18U5RcxHJAjklm2C4PSr68KqBX49wxP1siGbEXuBYBaw==}
+  '@terascope/data-mate@2.31.1':
+    resolution: {integrity: sha512-JkqPwnStFRwwVxriGOJlS2Mxyr2rBFKwlvrzTobT+LX5TEs4KzelzMOmKlsf2oSezpNf8q3U3+I61l0ce756FQ==}
     engines: {node: '>=22.0.0', pnpm: '>=12.3.4'}
     hasBin: true
 
-  '@terascope/data-types@2.28.0':
-    resolution: {integrity: sha512-JbR394tq12r38eLQinq9tGZhOMe+3+CYJAN2xoBykogjRLEMlOFHb7GITSoa3aHwIZyfeRYlvHAU3VyNznq64g==}
+  '@terascope/data-types@2.28.1':
+    resolution: {integrity: sha512-7SHiUOdJiT7Fpbc501fi02a+YMxTT/871nky0pKgJgeAutnj+dMveCBpUWIN/hrGU1A8UnOHGmAK3TxrQUqxBw==}
     engines: {node: '>=22.0.0', pnpm: '>=12.3.4'}
 
   '@terascope/docker-compose-js@2.3.0':
     resolution: {integrity: sha512-ijlM6jEWDKWYrWL1mTIALHot0VPjWjLYxZSNUxzfV0QZchs4eOprHQL7smT0m/z4xd1OZ3qrIkR5Z/m2pRlXUA==}
     engines: {node: '>=22.0.0', pnpm: '>=12.3.4'}
 
-  '@terascope/elasticsearch-api@5.29.0':
-    resolution: {integrity: sha512-Bw88CkkxHHczxeiaCPjI7MyxPXJWNOzNKKJFCw37i8s1QgqZVGPb+aOibdJDkOcUhadQTRF2zA1l8KbkrXMEVw==}
+  '@terascope/elasticsearch-api@5.29.1':
+    resolution: {integrity: sha512-Qv8/P/CYeC/jqGCQhfBQEIchjpyxV+3gknkVLcrfPvlxT0/tF73dOGlTAjvthcEZF6gswLf+0YLptzXov02RDw==}
     engines: {node: '>=22.0.0', pnpm: '>=12.3.4'}
 
-  '@terascope/eslint-config@1.6.0':
-    resolution: {integrity: sha512-l9gZH2p3bERaWpxCr1ue2x9VHdpleh80HRcGBu/QzVC1+Jkducurnu0NRvpqOyYC1ySPx0wXkTKP4AjzvtAmXA==}
+  '@terascope/eslint-config@1.6.1':
+    resolution: {integrity: sha512-cy6EEvQOxl3mimZrOibxepotSeR3ev6sH7BKRcZ69GvevOkdz9P4Jjwl12ukeO4ApcLo3mKHB0vFYpAW2oHZmw==}
     engines: {node: '>=22.0.0', pnpm: '>=12.3.4'}
 
   '@terascope/fetch-github-release@2.4.0':
@@ -1030,24 +1034,24 @@ packages:
     engines: {node: '>=24.0.0', pnpm: '>=12.4.1'}
     hasBin: true
 
-  '@terascope/geo-utils@2.28.0':
-    resolution: {integrity: sha512-jzUYh+CNoOXU5/LIAk+CC/xArKEh3cnH6mxB4LVPfswB0Itl0E6Fr5cz9nIQsLQMF8ROwQdiDFXH9VizIdB5Ww==}
+  '@terascope/geo-utils@2.28.1':
+    resolution: {integrity: sha512-QqEh9eWUVEdyvxAubN0Rzk9rmiScorsjzc0oIBX2WYXCRXbroJZO07ib00QUqZKS1D4khFhX1+FWdRTZkGDI2A==}
     engines: {node: '>=22.0.0', pnpm: '>=12.3.4'}
 
-  '@terascope/ip-utils@2.29.0':
-    resolution: {integrity: sha512-6J1AIu9W8IH+nPkkFqenOgqHOs7wnK4dTqv8xh++lSRLQKrz5s9HzqYsrT4NZqXcN58b2BUXwnwE5q8uCMdmTA==}
+  '@terascope/ip-utils@2.29.1':
+    resolution: {integrity: sha512-N0PEVXf5h/AEcRBisiKoSRvr6vCNJpN1DFJPGRvqTa3ys4D1IlXLxr8UxGGr9Xfj3Htp3yjpZFBw3iHGCYmAGw==}
     engines: {node: '>=22.0.0', pnpm: '>=12.3.4'}
 
-  '@terascope/job-components@2.30.0':
-    resolution: {integrity: sha512-Ql18N1M+0iotUgUw7vn8xJf3i9V1RPTZqkR9xXh/FSTs4wHdO1YlSz1eAltmaqKGHpD2SUwXUXlAM1paQinf5w==}
+  '@terascope/job-components@2.30.1':
+    resolution: {integrity: sha512-fT3/UC0lU/KSol8zMNgcIVs5Zi8Yx0cesLmHdRRP21R9ygj4TUZUwW4JWAtn0ZPK2BaSIayBRHCBY6rISfrDcQ==}
     engines: {node: '>=22.0.0', pnpm: '>=12.3.4'}
 
-  '@terascope/opensearch-client@2.28.0':
-    resolution: {integrity: sha512-YxPQ2NJ4q0kthnXAlGYoSkSCnOymvSflDOchg2HyIFXmyA7cNsgQxaPCo0v3Ylz3yxq/z+OaUhJ0wQwZ99BrLQ==}
+  '@terascope/opensearch-client@2.28.1':
+    resolution: {integrity: sha512-oLUBfkREY0dWGLo4lsBej0GTKRm3AM3mTLdagRgzMZVZrE+cvpAoX7r2AINCxyuAfL6tAouZjKJv5fgOGXNAmA==}
     engines: {node: '>=22.0.0', pnpm: '>=12.3.4'}
 
-  '@terascope/scripts@2.36.0':
-    resolution: {integrity: sha512-cHPu+SGfRplxLV9gi2DvgrPb3Bw0eT7DKvHO2EJwHGT1C6xhhLQo4m+llEChcu02OX30Y8785fu9x5Je6bjsTA==}
+  '@terascope/scripts@2.36.1':
+    resolution: {integrity: sha512-pQkUWBmf2sTHfTFxjd3GzJejRq9vFTctneihWvYpV1KXTADOPzFOaIdFM39rVvXQUgF5ChXySLHwH+fKKDh5XA==}
     engines: {node: '>=22.0.0', pnpm: '>=12.3.4'}
     hasBin: true
     peerDependencies:
@@ -1056,95 +1060,104 @@ packages:
       typescript:
         optional: true
 
-  '@terascope/sql-builder@0.6.0':
-    resolution: {integrity: sha512-Y7ABDJr2/D/1jeSkIU0UpgpbQoze58bpZDoLpYd5zn5FgFjrrXF7GVI3BTpC61+nvymYUgIOozdZlMhjDtvtxw==}
+  '@terascope/sql-builder@0.6.1':
+    resolution: {integrity: sha512-fO3yWpTJJwIyO0XlGjrUhlCT/Jbt9MEgrJsURc7jm+OK2Re0DqCh43fW/2y5tPErKEZQqHSrEyaGZbU84KPrQQ==}
     engines: {node: '>=22.0.0', pnpm: '>=12.3.4'}
 
-  '@terascope/teraslice-state-storage@2.29.0':
-    resolution: {integrity: sha512-Rz2GI3tcW1XrMw+8p2tnftBUoqwBUVMfKYcTc5Wc5+xZnWM6VO4MGfQJjQ+Xt3STfhuBy/I/uvjdvPQf6yHmnA==}
+  '@terascope/teraslice-state-storage@2.29.1':
+    resolution: {integrity: sha512-KYykc5awvPOlZG0Udign5kwrE0T8xyu5HZNVZbmNbDAu5zi4bkPNCU0/1qdlXAatJtTxEkEGr5bZWSmDl3y0Fw==}
     engines: {node: '>=22.0.0', pnpm: '>=12.3.4'}
 
   '@terascope/types@2.25.0':
     resolution: {integrity: sha512-AhaFX2EoEnEkDOeo2cUySIg95QsF1bSdavHQSI12ZyZsXrVaP8sUA8VR4rsb13wSDlDsEtDFjoiQcwK8sGQT9g==}
     engines: {node: '>=22.0.0', pnpm: '>=12.3.4'}
 
-  '@turf/bbox-polygon@7.4.0':
-    resolution: {integrity: sha512-hF0ylAOhzwk9i7m/PCmTtg+TP5AnFb9B+bMXgEPIYd/C3BOVet1YaA8nF6ViN5bNF0GSkWFYivvclSgWbtZyqg==}
+  '@turf/bbox-polygon@7.5.1':
+    resolution: {integrity: sha512-GdGRL/xDA8toA7Vr9+lTJN3nKvX+qh9w0a5ab8nwjh0DnGA8ipbdy6c1BIG7sxiXDqHboAjPOf7+VUwwzCvCYA==}
 
-  '@turf/bbox@7.4.0':
-    resolution: {integrity: sha512-yOX9lALc2GmjYUIE99+nRj7eZA7eDtx7Ixu/hrgIo+YqHvL1reaPVTC9rQWMHMm0pH0/WHjzk8uOpAHjptrudQ==}
+  '@turf/bbox@7.5.1':
+    resolution: {integrity: sha512-sueTEkqIuNlMArMnYkuStZ+tMidc1rQqB4utIo+CwD9lqJ+wvNAzmuy3YQndqWELnZsP7QKqvU1kpVSJ9tA4xA==}
 
-  '@turf/boolean-contains@7.4.0':
-    resolution: {integrity: sha512-vR8sfdKhSlDy6Jd6UAI2Bt27ZAU287G8lhLieIGfxKCpoUa2V8v3y0I9FH+ZpFen07I33aysHIZ4dMH92hBO3Q==}
+  '@turf/boolean-contains@7.5.1':
+    resolution: {integrity: sha512-Po7G7r5gzO74aKu5AXpfHUjVB/O8TjMzQ10JX6mc8/a+vS11B4gUC78Jl2k+iQ9yf0pOsQGpsgsL3iGgyz7igA==}
 
-  '@turf/boolean-disjoint@7.4.0':
-    resolution: {integrity: sha512-B6nXGFHa1+m181BZ5MOKa1l7/otws/NonUpOd0CKWTuBUzrlc6e60z/kRp5ceRYmE2LFOH5ZZxItnrsWgKc2VA==}
+  '@turf/boolean-disjoint@7.5.1':
+    resolution: {integrity: sha512-34LLIwnelycPYxuKSNG3v479JFhB6oUzhqUDQokr04dHHEGQ4ZgpJ9XUWfBV1VRSQSHJ/n03W+9s4aEmLoOk+g==}
 
-  '@turf/boolean-equal@7.4.0':
-    resolution: {integrity: sha512-OZWSaWvG7tZn90/7sBclZxpLyjrbxh8oNfOqrmdJigTY/XzAyjCE+jaweVTY8NGRkytC53kkDO0Q2DPZptpUcw==}
+  '@turf/boolean-equal@7.5.1':
+    resolution: {integrity: sha512-qfGdJWDqPdcDBZwbjJCDMJeNRS9oTWDJTheEW9sgqBiTJCCAvN0IXIr5s7ZY3rDNuybYOzvfNseb5iiIggf9Ow==}
 
-  '@turf/boolean-intersects@7.4.0':
-    resolution: {integrity: sha512-tV30WLBgLh89uGYpWsKjU29eMhdyhSh2Sc1IKmv1W0YFHKwp6oDm2eRajMzMgdtN8cl6Jyb8oFCmw4LbMMuWAQ==}
+  '@turf/boolean-intersects@7.5.1':
+    resolution: {integrity: sha512-6BGMvln8XxjWdtKmZIIFHkZ5Tpx6iq5VNRV26EcRPItvE+8TCddq571SEIuyBQTZYlIY/WPAnSrm/yGY5kHrig==}
 
   '@turf/boolean-point-in-polygon@7.4.0':
     resolution: {integrity: sha512-GQrHc6WSDHhf32GB/b9AGyOeC05AQ3nGN7ooWTrlCYefKn7X9/2wG9BNexF47AuyDq5jPdOvITVR26BLFWV+mA==}
 
-  '@turf/boolean-point-on-line@7.4.0':
-    resolution: {integrity: sha512-5i5UBeZf/LuzgavkIj8L8L5/8SYWItWzQQcE9ymFZr60lV5lM8eFvQDfzAz2R3WQFCrxXExPqNvAVZOKGUyvoA==}
+  '@turf/boolean-point-in-polygon@7.5.1':
+    resolution: {integrity: sha512-CNyNDgYHaBoLNZN4huhQl0dGrRAoN1bKFsBIQFkVPmsvYNtFbGMITqhCad2iinu2MPGrANhYWMA1qUWi7+WEUA==}
 
-  '@turf/boolean-within@7.4.0':
-    resolution: {integrity: sha512-wld+Og3HZlSe+QcovDY4JKLDkEqOx6gW52jkvAWIvbr4fDB/HUV95zX6SY78reJwm6hNwmnuX3nSriWooLU4HA==}
+  '@turf/boolean-point-on-line@7.5.1':
+    resolution: {integrity: sha512-Chu7WMXWnbpDd7y07jtHUaKurPF9OsGhwQkm8OksVlfZRODC2j/8pzIMq7PEBCmD3TIVKujervzHX4jfhmPeLA==}
 
-  '@turf/circle@7.4.0':
-    resolution: {integrity: sha512-H7dXQP7WRpIE/UwZFFGYoSewsali5rjk9yzHPNZ03Bc9F11PWA3H+lwznEWmi/wLMMx91uMU+NkyGtJUeQr9cg==}
+  '@turf/boolean-within@7.5.1':
+    resolution: {integrity: sha512-gV8EvriSSM8AGunPPRDqIyt0wDQw55DpbxZipub2BUsSx4TcJ2YT5ikXvIIw9q6btxFwbiVx7wS4pGCYa0lcgg==}
 
-  '@turf/clean-coords@7.4.0':
-    resolution: {integrity: sha512-xl3lVPey/FyVc3Z+drAWtVuVtvt737RHKGUMGyuskmKYW0JUeFDgqSR0OnrDfxXWb58Im/65BgPd1B+TUA9WfA==}
+  '@turf/circle@7.5.1':
+    resolution: {integrity: sha512-YEbXcOuHtBEoEpGx9JJdihlGukn4xYoNCI6sMIkEMnWMnfM+e6LmU5KvVkvNyYaUYfbzjWqoZX2TP3qJadpaHw==}
 
-  '@turf/clone@7.4.0':
-    resolution: {integrity: sha512-IfYnuil7XYJauy3crzIYEr26QkmBiTgFdGfYwUUe3S6dawX+lyb3vhuaYyssEPcCJq83g0G7hwxZy7141Mmzjg==}
+  '@turf/clean-coords@7.5.1':
+    resolution: {integrity: sha512-3/OUVntvlTlF/mMc09N5faGfbshAS+/XKwPAZwTwEaKq3RAUj9pukRUNFUt60LtyfMy8jCYTOhUhkZlKpSSfaw==}
 
-  '@turf/destination@7.4.0':
-    resolution: {integrity: sha512-+jFpOUtzCiN8l9ZOvr66rxi/UxizphXaBDldaw9NfxlX/HcMn3ZDzC8IiCHiNXAilVh4WpCH0qqmH9ykOgdBKA==}
+  '@turf/clone@7.5.1':
+    resolution: {integrity: sha512-JsUlAO006a6r1IxkdDUKLAbSQiiX4c70Rn4Px+SMnkIRpmCYNL3dyaQYXiNH62YILSwOU2BeJqJAlCOYinac2w==}
 
-  '@turf/distance@7.4.0':
-    resolution: {integrity: sha512-ODkopQDG1m/U6Mx7OMmShncaCvneomwX3lZY1CDA7x40bhDdTTRYP/n/6LicZVyIO4/oK+aXkov4NOtWYthA2g==}
+  '@turf/destination@7.5.1':
+    resolution: {integrity: sha512-KtHB/0Xfu/5UdRrB04LAXqIxof1eaJmyVTEN4k54acJMDgGEQMooWqd21UhxjwU/7Esl8w7LQrmgj0EVgTU4Fw==}
 
-  '@turf/geojson-rbush@7.4.0':
-    resolution: {integrity: sha512-o+debVj+6KQ2p0VebH+FgcTig2jUuG6mWMgLYvb34c7cOHoEuY6ICvKRKtHn/XcHa6eyoSk0TvnLEJAfFTQDMg==}
+  '@turf/distance@7.5.1':
+    resolution: {integrity: sha512-9iby1nNlycoDhQu48Gn5nEUP2KSdgo7evEKmcJPJ9ZM7aiVADMz4TwFDfrUbJJS7smj16VAzma0eAk+lsvG3Rw==}
+
+  '@turf/geojson-rbush@7.5.1':
+    resolution: {integrity: sha512-qUEGxhWwGSCBJ7URMcLY4r16/C33BIufyZ1YU7ZpEFfn4h++JTyjBBzx3BuZpPUlBch935g4S7ImcuZqZs2Ozw==}
 
   '@turf/helpers@7.4.0':
     resolution: {integrity: sha512-7PAwLZqOdRzTI5g9bHvUwlloAXPDH/mlajtryk0tw4ZwGMtmXsAyF4QundsAMfy4u48Fyd3AUqMXY0SMxqJGWg==}
 
+  '@turf/helpers@7.5.1':
+    resolution: {integrity: sha512-tPEbYTnpOqiu+jjjawSX5h36E4GDtXh+Ip2e/OeAf9PDnBt058nB2f2jl5hjEqNSQPU/GmL4asFXWZOx2FD9AA==}
+
   '@turf/invariant@7.4.0':
     resolution: {integrity: sha512-OAsc3qdNx+tRqzWmMNFMnVlWWACIqnYqIejZKvb2oKkKPYJJrURPXZ6OdrGD58ljJMolLoqwIZGSx3VndaEjxg==}
 
-  '@turf/line-intersect@7.4.0':
-    resolution: {integrity: sha512-5qNmEJ/0tQEaUUKSt2zIZGIS6eYGn3T7Z32yN6+Py0ANs8ln3dQNWaDyOEMms/qVY7BFvSaO+8iBmD8vlHdNcA==}
+  '@turf/invariant@7.5.1':
+    resolution: {integrity: sha512-hN4biSEKqBKLWBY8SvhfXRlP6SK5U8mqpP6L5OxyOaPKcVQPVBduguZTOCW+3w4XHtE3XZDNJJ6rNEEsz7ox+Q==}
 
-  '@turf/line-segment@7.4.0':
-    resolution: {integrity: sha512-v4Gnxpj6XqWbl4d/aVZHYwvSFzaTGGBW4eQQ9Ozqcgt+bvignOMdtVogFDHSWKDj9Gr2tbS2jYp57c8OTa+Olw==}
+  '@turf/line-intersect@7.5.1':
+    resolution: {integrity: sha512-75keW8kxJ0Y1YkCd2gAb4leb56mvwvcLhk4zNM7GpyIX5t6vvXeqPPpGDKSI8XH8EfnFraeV1hVqdtsB0EMfYw==}
 
-  '@turf/line-split@7.4.0':
-    resolution: {integrity: sha512-bAij7u19sFVdYoAp3bQnu/cVzlORxM/W3FM+WeFN/VvGkZ6YiAtcPq/lLP4WwK3WxthTcavED3wbd32iXGpzZw==}
+  '@turf/line-segment@7.5.1':
+    resolution: {integrity: sha512-IRt1oLsowKs4C6gKhLeWRjwH9VDudMTlzzhcAyikFTuuIVf5tk/MwLvSfEgD+p+ZDrMPx64eF1szKgYXVU1qvg==}
 
-  '@turf/line-to-polygon@7.4.0':
-    resolution: {integrity: sha512-wUsYNTP+tN+2J0+tzakKVHdo6Y1Pe8Ne1rJUuCxZRumwOFyML6/aIQvQaXdbAjN0gmfuoZTCv78RDSZBtsAPAQ==}
+  '@turf/line-split@7.5.1':
+    resolution: {integrity: sha512-dhR8PtfcTtbRsfqjf7wk4GXE+MlP1hbUGcrr1HKNIr6GHHRuEPkKkr/9qW4wIBPA8EUHxaoUlQdlODzmuEzkEg==}
 
-  '@turf/meta@7.4.0':
-    resolution: {integrity: sha512-3cLUvlEyDuSnMSzrjhaLAEiYR8xhbfWyTVQlrlEw40xL81d4KF4PqUWbjTXKpXZStdYbet2GCurl79KMypNw6g==}
+  '@turf/line-to-polygon@7.5.1':
+    resolution: {integrity: sha512-KHlBjD/d2oKqrFhZSfyU4/2zj5rxk8PbyJeB3UM4pEMouts4avQyStdUAk61LF4CltRQ+YVbxJtsIX7d/4RvaA==}
 
-  '@turf/nearest-point-on-line@7.4.0':
-    resolution: {integrity: sha512-eKTKf/qODIsPankYMZrNfI3LjLaVtQvYV/1hcj9kH/Zr3GfLUszevjhTRDZtMgTFrv8+awW3+MyhmN+PJGuLdQ==}
+  '@turf/meta@7.5.1':
+    resolution: {integrity: sha512-yx99toFmfcnE8QR6hPHY5PD8h2dPjZnljbWSxqPqeH/lB3lyGPVDtMLCxAkVk2j0nhktPJkszQinti5T6A2fMg==}
 
-  '@turf/polygon-to-line@7.4.0':
-    resolution: {integrity: sha512-LCHZ9bojUj99et83ZLGpSR/PFx48c0tcjtfuI1nn66a6Q+EGy7GO4NsHv4rWZsC8Lljy5ldbJ3dd8+WGnAk7dw==}
+  '@turf/nearest-point-on-line@7.5.1':
+    resolution: {integrity: sha512-2pT3yZaX28EjiX2IA5dLHJwotPYOmtTJ+qUONQga90cBIAEU2iEk3AGd7GE8ej2sGHU/5QiaXqcdh1g7IvFovA==}
 
-  '@turf/random@7.4.0':
-    resolution: {integrity: sha512-ttoPPPQppLYww3ZSeOSlbZlaH4Ki4Mxrdu7wMuDWNrINEhrkr/PuqWyIDISTpILsSARqT0Zzfjwdp0ptkUyakw==}
+  '@turf/polygon-to-line@7.5.1':
+    resolution: {integrity: sha512-/gUwixTanALeeIgG079vywnHsG0KKWNS6DI9ZljuRLC/Mr+FVNWOfnWfuvsleuai1GbWArilQURChSoZ91cO/Q==}
 
-  '@turf/truncate@7.4.0':
-    resolution: {integrity: sha512-eTXO62l1mD++mKlhUqLNHGcgCQvhxXJGB/EUL1KSzpVIeMYtgcmItAneWdHW+gEpmHfjeDjBuvtbZWA23r7Eig==}
+  '@turf/random@7.5.1':
+    resolution: {integrity: sha512-sa48HXFlvLbEI9HmWj7MQ/9pCVQBtbKscvDBe+xpt65NptLqRQ8dB7htCST8k2xAOSFUH/T3RY0KHXS86Sr27w==}
+
+  '@turf/truncate@7.5.1':
+    resolution: {integrity: sha512-c+w0RIVZU7lfYwIwcsETai4go2s3R9+GE8zvWywycWUfj39GQ0XBhgDTHxeDOIaSqeuabp3q5FmJH3gnyxS4pg==}
 
   '@tybys/wasm-util@0.10.3':
     resolution: {integrity: sha512-F3fo1MYrRJYL3zER0OUOmkutjr1Vp23m7OsSgp7nq4SP6OqX6C/56XFIPAl5bt3zaBRjmW7SGz3u/6LwFpYcOg==}
@@ -2044,8 +2057,8 @@ packages:
       '@testing-library/dom':
         optional: true
 
-  eslint-plugin-jest@29.16.6:
-    resolution: {integrity: sha512-q8TVr0rlNvUD0XnafGWkwtPeX+tTl2llP86EDl3sJtwWrQA/JT9SIu2hLLZbhhX6fT5SDE4O0gIKyZUujKnkYA==}
+  eslint-plugin-jest@29.16.11:
+    resolution: {integrity: sha512-j1l65HxuAXQoLiEr/Eu/k/ibatT/tVhxc9RgVnYiEtbjpkQVjE1Yhn1gFe0G0sLTo6odDHaQl9h7kPHunsvGqQ==}
     engines: {node: ^20.12.0 || ^22.0.0 || >=24.0.0}
     peerDependencies:
       '@typescript-eslint/eslint-plugin': ^8.0.0
@@ -2078,8 +2091,8 @@ packages:
     peerDependencies:
       eslint: ^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7
 
-  eslint-plugin-testing-library@7.16.2:
-    resolution: {integrity: sha512-8gleGnQXK2ZA3hHwjCwpYTZvM+9VsrJ+/9kDI8CjqAQGAdMQOdn/rJNu7ZySENuiWlGKQWyZJ4ZjEg2zamaRHw==}
+  eslint-plugin-testing-library@7.16.3:
+    resolution: {integrity: sha512-h1c8GVno1HzqQadJh1P5FS2hj5lWZV/MpqYYmnt/XQiylC85noUVT4vRE243FDCG1G4Qt5a+awLBO3GTfNb/fQ==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
@@ -2102,6 +2115,17 @@ packages:
 
   eslint@9.39.4:
     resolution: {integrity: sha512-XoMjdBOwe/esVgEvLmNsD3IRHkm7fbKIUGvrleloJXUZgDHig2IPWNniv+GwjyJXzuNqVjlr5+4yVUZjycJwfQ==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+    deprecated: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+    hasBin: true
+    peerDependencies:
+      jiti: '*'
+    peerDependenciesMeta:
+      jiti:
+        optional: true
+
+  eslint@9.39.5:
+    resolution: {integrity: sha512-DgZS62aPLXKlnxILS/AYCoRvHaZeXceIzlXPkkGGzJWSow1aEk0lbTlxUSlyjC8jcaKxAdOnTDz+o1JFSBsyjw==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     deprecated: This version is no longer supported. Please see https://eslint.org/version-support for other options.
     hasBin: true
@@ -2340,17 +2364,17 @@ packages:
     resolution: {integrity: sha512-oahGvuMGQlPw/ivIYBjVSrWAfWLBeku5tpPE2fOPLi+WHffIWbuh2tCjhyQhTBPMf5E9jDEH4FOmTYgYwbKwtQ==}
     engines: {node: '>=18'}
 
-  globals@17.14.0:
-    resolution: {integrity: sha512-UtdkTVyAJePQv0J2M9Xe4L0ruNSDV314XiIJsADI2Zf40bcdAonE/D/OhAU8AT99oij9mhLByb+NvA3QWZYgCg==}
+  globals@17.15.0:
+    resolution: {integrity: sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==}
     engines: {node: '>=18'}
 
   globalthis@1.0.4:
     resolution: {integrity: sha512-DpLKbNU4WylpxJykQujfCcwYWiV/Jhm50Goo0wrVILAv5jOr9d+H+UR3PhSCD2rCCEIg0uc+G+muBTwD54JhDQ==}
     engines: {node: '>= 0.4'}
 
-  globby@16.2.4:
-    resolution: {integrity: sha512-c8B/VNLmxRcmqqenRA9t+9IyOjf9+V6lTxPaUJLqOCONdQkWZ0ETYgX0qbtJqPsgCNusT9MZ5Jeidw8Eb9tn2g==}
-    engines: {node: '>=20'}
+  globby@17.0.0:
+    resolution: {integrity: sha512-g9tl6XCKBsYsGAuKvg8BismI/a8cx+hG0vnrLnX6yHv8AiHRJG6RguvnpMTY3H/JW1ahfBy7v++GvnoDIZKI/w==}
+    engines: {node: '>=22'}
 
   gopd@1.2.0:
     resolution: {integrity: sha512-ZUKRh6/kUFoAiTAtTYPZJ3hw9wNxx+BIBOijnlG9PnrJsCcSjs1wyyD6vJpaYtgnzDrKYRSqf3OO6Rfa93xsRg==}
@@ -2362,6 +2386,10 @@ packages:
 
   got@16.2.0:
     resolution: {integrity: sha512-aOgWdlVL/pipu3Cqr9okwOdRZPsWwntgTup+eTn2fE1k4vky6oybjVUZxCSdAfOJkSxoyGKcGlgxf2+LcPdgVg==}
+    engines: {node: '>=22'}
+
+  got@16.3.2:
+    resolution: {integrity: sha512-EdhBdIVjgAKgNuzwlztWXtyPyqaRfN8SUioBJiODIZfBLzJRhFXEvP35Jl9Zk6R3iUxq9N+Y6mWEpRW0Jpd8RA==}
     engines: {node: '>=22'}
 
   graceful-fs@4.2.10:
@@ -2443,6 +2471,10 @@ packages:
 
   ignore@5.3.2:
     resolution: {integrity: sha512-hsBTNUqQTDwkWtcdYI2i06Y/nUBEsNEDJKjWdigLvegy8kDuJAS8uRlpkkcQpyEXL0Z/pjDy5HBmMjRCJ2gq+g==}
+    engines: {node: '>= 4'}
+
+  ignore@7.0.17:
+    resolution: {integrity: sha512-0c3zcBRlWmcKhcIQWckzkYncJRv5HHB8O32wO/FcWL8DDXWDJgiEF6SX9ThbTv5h/eZ+xJK+VvDjjQ+cQJhp3Q==}
     engines: {node: '>= 4'}
 
   ignore@7.0.8:
@@ -2860,8 +2892,16 @@ packages:
     resolution: {integrity: sha512-CY6crGq313MX8GkwvB7tzgp99vjQxY1++5y10/BKN/GUfHqWaOGQMNZkBvqSzsZKWk/ijwHlWzzkLulsGHhjWQ==}
     hasBin: true
 
+  js-yaml@4.3.3:
+    resolution: {integrity: sha512-Ba8qCsNXxvfnGJyExbqwstn5IFwq8XC2HkzWmJasttDy0B+wDPhZ6CfwcSpSUcgjChic8VBPQG0yumFhofT0rQ==}
+    hasBin: true
+
   js-yaml@5.5.0:
     resolution: {integrity: sha512-paNr4LFIFPjeeSmwNYdrb8FafLLG/Cr2Af3GjbsHJ5CxIjH4r0c2emlmRdAtpPAieP1gRVzk6buBbVP5gBMGAg==}
+    hasBin: true
+
+  js-yaml@5.6.1:
+    resolution: {integrity: sha512-4JvNA7WykflevZVCbqF7eXF6rlAf6MJnjaHtglP4ZL5IILblKtqDvlrQPoGZ9UayRXn+C8SRMCMj7YV7YJlPrw==}
     hasBin: true
 
   jsep@1.4.0:
@@ -3251,8 +3291,8 @@ packages:
     resolution: {integrity: sha512-LaNjtRWUBY++zB5nE/NwcaoMylSPk+S+ZHNB1TzdbMJMny6dynpAGt7X/tl/QYq3TIeE6nxHppbo2LGymrG5Pw==}
     engines: {node: '>=10'}
 
-  p-map@7.1.1:
-    resolution: {integrity: sha512-6Lh3jQPLthYujSrlw6ccWXBGZTkoTCz27Hd92g79LH/kjAbgoEu0t442cCCNbegPSJsA0lwDX8z0bcKtkpA32g==}
+  p-map@7.1.2:
+    resolution: {integrity: sha512-pwkZBFsy3HUZPeQjWLqYeSxW7tZS+3sCitdRIaEgnib19IJOsZIlNfsKr7yHr9pYpJQTbTkzboRLvngjgjv7ag==}
     engines: {node: '>=18'}
 
   p-try@1.0.0:
@@ -3640,10 +3680,6 @@ packages:
     resolution: {integrity: sha512-g9Q1haeby36OSStwb4ntCGGGaKsaVSjQ68fBxoQcutl5fS1vuY18H3wSt3jFyFtrkx+Kz0V1G85A4MyAdDMi2Q==}
     engines: {node: '>=8'}
 
-  slash@5.1.0:
-    resolution: {integrity: sha512-ZA6oR3T/pEyuqwMgAKT0/hAv8oAXckzbkmR0UkUosQ+Mc4RxGoJkRmwHgHufaenlyAgE1Mxgpdcrf75y6XcnDg==}
-    engines: {node: '>=14.16'}
-
   slice-source@0.4.1:
     resolution: {integrity: sha512-YiuPbxpCj4hD9Qs06hGAz/OZhQ0eDuALN0lRWJez0eD/RevzKqGdUx1IOMUnXgpr+sXZLq3g8ERwbAH0bCb8vg==}
 
@@ -3816,12 +3852,12 @@ packages:
   teex@1.0.1:
     resolution: {integrity: sha512-eYE6iEI62Ni1H8oIa7KlDU6uQBtqr4Eajni3wX7rpfXD8ysFx8z0+dri+KWEPWpBsxXfxu58x/0jvTVT1ekOSg==}
 
-  teraslice-client-js@2.28.0:
-    resolution: {integrity: sha512-yV1MmgJqvltRTQKpHhqk1M5sBsB3heM7v6eLGtC48lUVYed7KaptRTtiEgsWIw0HGFKXRaHdmzyiZuCaqV2A1A==}
+  teraslice-client-js@2.28.1:
+    resolution: {integrity: sha512-CrRNVGeJ/8Sr7r0h3BpLP0cafbE70oWa8YHn4ThixDJczZjKubefzkELI9bpurJ9uIJyrP7N2Yw/WBtyalZ/TQ==}
     engines: {node: '>=22.0.0', pnpm: '>=12.3.4'}
 
-  teraslice-test-harness@2.31.0:
-    resolution: {integrity: sha512-PBxeueaw7D2oz5+NLq9uqCSpi9sS8QTyxCb36gXam0QYoB2J5MDF9+AQPkOf602GUK0wn1FBemYf4ti19tJfbw==}
+  teraslice-test-harness@2.31.1:
+    resolution: {integrity: sha512-l8//LSOxzDNq8VLFLtJo0tQiC1cR/xc+gRpoTnz7vJS8avg76M9V9hYLn20Xr7XnI+hBOPU14L5Cw/O4UcwHzg==}
     engines: {node: '>=22.0.0', pnpm: '>=12.3.4'}
 
   test-exclude@7.0.2:
@@ -3993,8 +4029,8 @@ packages:
     resolution: {integrity: sha512-+QBBXBCvifc56fsbuxZQ6Sic3wqqc3WWaqxs58gvJrcOuN83HGTCwz3oS5phzU9LthRNE9VrJCFCLUgHeeFnfA==}
     engines: {node: '>=18'}
 
-  unicorn-magic@0.4.0:
-    resolution: {integrity: sha512-wH590V9VNgYH9g3lH9wWjTrUoKsjLF6sGLjhR4sH1LWpLmCOH0Zf7PukhDA8BiS7KHe4oPNkcTHqYkj7SOGUOw==}
+  unicorn-magic@0.4.1:
+    resolution: {integrity: sha512-lzlXPoVB0Uy/FvTaUgX39RbixYiSKoc3JSoSf01+0c2B6FR3qdYIPN7Qjo/AV7n6sqLCk0509cT3LRj1oSZ1+A==}
     engines: {node: '>=20'}
 
   universalify@2.0.1:
@@ -4100,8 +4136,8 @@ packages:
       utf-8-validate:
         optional: true
 
-  xlucene-parser@2.29.0:
-    resolution: {integrity: sha512-VXaqQAi6IbVYaaD8FID3lXhWTt3QXtgqsXahY72v4wh6MO3+avQEkr8RSSXRPRyo1URUf64Yckzik0K1s2oreg==}
+  xlucene-parser@2.29.1:
+    resolution: {integrity: sha512-zPvgRqcDRa5aJVTeaso7sq+wrRFc6dM9gua2DgMyls9gx6Jahaik2w60BJMjXpM6NRMSgw6jSM3E8ZJNUsJ25g==}
     engines: {node: '>=22.0.0', pnpm: '>=12.3.4'}
 
   y18n@5.0.8:
@@ -4130,6 +4166,10 @@ packages:
 
   yargs@18.2.0:
     resolution: {integrity: sha512-9OpKOLeaoNFecEp7P6iYbzze/5CqWoH7N3SMs/6y1XF4nMvFMspEGZzJ6uFi9MmQwXhyzqYoSEKO3tvA3Z/o2w==}
+    engines: {node: ^20.19.0 || ^22.12.0 || >=23}
+
+  yargs@18.2.1:
+    resolution: {integrity: sha512-0jkW1G4tKoGBS83KX29iv8yjnnfWi2mpl/llURSvX+ldzzowcb7yfhGNWtoInymcYjRSqh1n/ZfcuJZoc/fZfQ==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=23}
 
   yauzl@3.4.0:
@@ -4405,9 +4445,9 @@ snapshots:
       tslib: 2.8.1
     optional: true
 
-  '@eslint-community/eslint-utils@4.10.1(eslint@9.39.4(supports-color@8.1.1))':
+  '@eslint-community/eslint-utils@4.10.1(eslint@9.39.5(supports-color@8.1.1))':
     dependencies:
-      eslint: 9.39.4(supports-color@8.1.1)
+      eslint: 9.39.5(supports-color@8.1.1)
       eslint-visitor-keys: 3.4.3
 
   '@eslint-community/eslint-utils@4.9.1(eslint@9.39.4(supports-color@8.1.1))':
@@ -4417,11 +4457,11 @@ snapshots:
 
   '@eslint-community/regexpp@4.12.2': {}
 
-  '@eslint/compat@2.1.1(eslint@9.39.4(supports-color@8.1.1))':
+  '@eslint/compat@2.1.1(eslint@9.39.5(supports-color@8.1.1))':
     dependencies:
       '@eslint/core': 1.2.1
     optionalDependencies:
-      eslint: 9.39.4(supports-color@8.1.1)
+      eslint: 9.39.5(supports-color@8.1.1)
 
   '@eslint/config-array@0.21.2(supports-color@8.1.1)':
     dependencies:
@@ -4452,6 +4492,20 @@ snapshots:
       ignore: 5.3.2
       import-fresh: 3.3.1
       js-yaml: 4.3.1
+      minimatch: 3.1.5
+      strip-json-comments: 3.1.1
+    transitivePeerDependencies:
+      - supports-color
+
+  '@eslint/eslintrc@3.3.7(supports-color@8.1.1)':
+    dependencies:
+      ajv: 6.14.0
+      debug: 4.4.3(supports-color@8.1.1)
+      espree: 10.4.0
+      globals: 14.0.0
+      ignore: 5.3.2
+      import-fresh: 3.3.1
+      js-yaml: 4.3.3
       minimatch: 3.1.5
       strip-json-comments: 3.1.1
     transitivePeerDependencies:
@@ -4981,17 +5035,17 @@ snapshots:
     dependencies:
       '@sinonjs/commons': 3.0.1
 
-  '@stylistic/eslint-plugin@5.10.0(eslint@9.39.4(supports-color@8.1.1))':
+  '@stylistic/eslint-plugin@5.10.0(eslint@9.39.5(supports-color@8.1.1))':
     dependencies:
-      '@eslint-community/eslint-utils': 4.10.1(eslint@9.39.4(supports-color@8.1.1))
+      '@eslint-community/eslint-utils': 4.10.1(eslint@9.39.5(supports-color@8.1.1))
       '@typescript-eslint/types': 8.71.2
-      eslint: 9.39.4(supports-color@8.1.1)
+      eslint: 9.39.5(supports-color@8.1.1)
       eslint-visitor-keys: 4.2.1
       espree: 10.4.0
       estraverse: 5.3.0
       picomatch: 4.0.7
 
-  '@terascope/core-utils@2.28.0(supports-color@8.1.1)':
+  '@terascope/core-utils@2.28.1(supports-color@8.1.1)':
     dependencies:
       '@terascope/types': 2.25.0
       '@types/lodash-es': 4.17.12
@@ -5009,7 +5063,7 @@ snapshots:
       mnemonist: 0.40.8
       moment: 2.31.0
       ms: 2.1.3
-      p-map: 7.1.1
+      p-map: 7.1.2
       shallow-clone: 3.0.1
       validator: 13.15.35
       yauzl: 3.4.0
@@ -5017,17 +5071,17 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@terascope/data-mate@2.31.0(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
+  '@terascope/data-mate@2.31.1(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
     dependencies:
       '@duckdb/node-api': 1.5.5-r.3
       '@faker-js/faker': 10.6.0
-      '@terascope/core-utils': 2.28.0(supports-color@8.1.1)
-      '@terascope/data-types': 2.28.0(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
-      '@terascope/geo-utils': 2.28.0(supports-color@8.1.1)
-      '@terascope/ip-utils': 2.29.0(supports-color@8.1.1)
-      '@terascope/sql-builder': 0.6.0(supports-color@8.1.1)
+      '@terascope/core-utils': 2.28.1(supports-color@8.1.1)
+      '@terascope/data-types': 2.28.1(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@terascope/geo-utils': 2.28.1(supports-color@8.1.1)
+      '@terascope/ip-utils': 2.29.1(supports-color@8.1.1)
+      '@terascope/sql-builder': 0.6.1(supports-color@8.1.1)
       '@terascope/types': 2.25.0
-      '@turf/random': 7.4.0
+      '@turf/random': 7.5.1
       '@types/validator': 13.15.11
       awesome-phonenumber: 7.8.0
       big-json: 3.2.0
@@ -5040,15 +5094,15 @@ snapshots:
       uuid: 14.0.3
       valid-url: 1.0.9
       validator: 13.15.35
-      xlucene-parser: 2.29.0(supports-color@8.1.1)
+      xlucene-parser: 2.29.1(supports-color@8.1.1)
     transitivePeerDependencies:
       - jest
       - supports-color
       - typescript
 
-  '@terascope/data-types@2.28.0(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
+  '@terascope/data-types@2.28.1(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
     dependencies:
-      '@terascope/core-utils': 2.28.0(supports-color@8.1.1)
+      '@terascope/core-utils': 2.28.1(supports-color@8.1.1)
       '@terascope/types': 2.25.0
       graphql: 16.12.0
       jest-extended: 7.0.0(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(typescript@6.0.3)
@@ -5063,32 +5117,32 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@terascope/elasticsearch-api@5.29.0(supports-color@8.1.1)':
+  '@terascope/elasticsearch-api@5.29.1(supports-color@8.1.1)':
     dependencies:
-      '@terascope/core-utils': 2.28.0(supports-color@8.1.1)
+      '@terascope/core-utils': 2.28.1(supports-color@8.1.1)
       '@terascope/types': 2.25.0
       setimmediate: 1.0.5
     transitivePeerDependencies:
       - supports-color
 
-  '@terascope/eslint-config@1.6.0(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)':
+  '@terascope/eslint-config@1.6.1(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
-      '@eslint/compat': 2.1.1(eslint@9.39.4(supports-color@8.1.1))
+      '@eslint/compat': 2.1.1(eslint@9.39.5(supports-color@8.1.1))
       '@eslint/js': 9.39.5
-      '@stylistic/eslint-plugin': 5.10.0(eslint@9.39.4(supports-color@8.1.1))
-      '@typescript-eslint/eslint-plugin': 8.71.2(@typescript-eslint/parser@8.71.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
-      '@typescript-eslint/parser': 8.71.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
-      eslint: 9.39.4(supports-color@8.1.1)
-      eslint-plugin-import: 2.32.0(@typescript-eslint/parser@8.71.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)
-      eslint-plugin-jest: 29.16.6(@typescript-eslint/eslint-plugin@8.71.2(@typescript-eslint/parser@8.71.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.4(supports-color@8.1.1))(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
-      eslint-plugin-jest-dom: 5.5.0(eslint@9.39.4(supports-color@8.1.1))
-      eslint-plugin-jsx-a11y: 6.10.2(eslint@9.39.4(supports-color@8.1.1))
-      eslint-plugin-react: 7.37.5(eslint@9.39.4(supports-color@8.1.1))
-      eslint-plugin-react-hooks: 5.2.0(eslint@9.39.4(supports-color@8.1.1))
-      eslint-plugin-testing-library: 7.16.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
-      globals: 17.14.0
+      '@stylistic/eslint-plugin': 5.10.0(eslint@9.39.5(supports-color@8.1.1))
+      '@typescript-eslint/eslint-plugin': 8.71.2(@typescript-eslint/parser@8.71.2(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/parser': 8.71.2(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      eslint: 9.39.5(supports-color@8.1.1)
+      eslint-plugin-import: 2.32.0(@typescript-eslint/parser@8.71.2(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)
+      eslint-plugin-jest: 29.16.11(@typescript-eslint/eslint-plugin@8.71.2(@typescript-eslint/parser@8.71.2(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.5(supports-color@8.1.1))(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      eslint-plugin-jest-dom: 5.5.0(eslint@9.39.5(supports-color@8.1.1))
+      eslint-plugin-jsx-a11y: 6.10.2(eslint@9.39.5(supports-color@8.1.1))
+      eslint-plugin-react: 7.37.5(eslint@9.39.5(supports-color@8.1.1))
+      eslint-plugin-react-hooks: 5.2.0(eslint@9.39.5(supports-color@8.1.1))
+      eslint-plugin-testing-library: 7.16.3(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      globals: 17.15.0
       typescript: 6.0.3
-      typescript-eslint: 8.71.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      typescript-eslint: 8.71.2(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
     transitivePeerDependencies:
       - '@testing-library/dom'
       - eslint-import-resolver-typescript
@@ -5099,7 +5153,7 @@ snapshots:
 
   '@terascope/fetch-github-release@2.4.0(supports-color@8.1.1)':
     dependencies:
-      '@terascope/core-utils': 2.28.0(supports-color@8.1.1)
+      '@terascope/core-utils': 2.28.1(supports-color@8.1.1)
       got: 16.2.0
       multi-progress: 4.0.0(progress@2.0.3)
       progress: 2.0.3
@@ -5107,37 +5161,37 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@terascope/geo-utils@2.28.0(supports-color@8.1.1)':
+  '@terascope/geo-utils@2.28.1(supports-color@8.1.1)':
     dependencies:
-      '@terascope/core-utils': 2.28.0(supports-color@8.1.1)
+      '@terascope/core-utils': 2.28.1(supports-color@8.1.1)
       '@terascope/types': 2.25.0
-      '@turf/bbox': 7.4.0
-      '@turf/bbox-polygon': 7.4.0
-      '@turf/boolean-contains': 7.4.0
-      '@turf/boolean-disjoint': 7.4.0
-      '@turf/boolean-equal': 7.4.0
-      '@turf/boolean-intersects': 7.4.0
-      '@turf/boolean-point-in-polygon': 7.4.0
-      '@turf/boolean-within': 7.4.0
-      '@turf/circle': 7.4.0
-      '@turf/helpers': 7.4.0
-      '@turf/invariant': 7.4.0
-      '@turf/line-to-polygon': 7.4.0
+      '@turf/bbox': 7.5.1
+      '@turf/bbox-polygon': 7.5.1
+      '@turf/boolean-contains': 7.5.1
+      '@turf/boolean-disjoint': 7.5.1
+      '@turf/boolean-equal': 7.5.1
+      '@turf/boolean-intersects': 7.5.1
+      '@turf/boolean-point-in-polygon': 7.5.1
+      '@turf/boolean-within': 7.5.1
+      '@turf/circle': 7.5.1
+      '@turf/helpers': 7.5.1
+      '@turf/invariant': 7.5.1
+      '@turf/line-to-polygon': 7.5.1
       geo-tz: 8.1.11
       latlon-geohash: 2.0.0
     transitivePeerDependencies:
       - supports-color
 
-  '@terascope/ip-utils@2.29.0(supports-color@8.1.1)':
+  '@terascope/ip-utils@2.29.1(supports-color@8.1.1)':
     dependencies:
-      '@terascope/core-utils': 2.28.0(supports-color@8.1.1)
+      '@terascope/core-utils': 2.28.1(supports-color@8.1.1)
       '@terascope/types': 2.25.0
     transitivePeerDependencies:
       - supports-color
 
-  '@terascope/job-components@2.30.0(supports-color@8.1.1)':
+  '@terascope/job-components@2.30.1(supports-color@8.1.1)':
     dependencies:
-      '@terascope/core-utils': 2.28.0(supports-color@8.1.1)
+      '@terascope/core-utils': 2.28.1(supports-color@8.1.1)
       '@terascope/types': 2.25.0
       import-meta-resolve: 4.2.0
       prom-client: 15.1.3
@@ -5146,10 +5200,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@terascope/opensearch-client@2.28.0(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
+  '@terascope/opensearch-client@2.28.1(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
     dependencies:
-      '@terascope/core-utils': 2.28.0(supports-color@8.1.1)
-      '@terascope/data-types': 2.28.0(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@terascope/core-utils': 2.28.1(supports-color@8.1.1)
+      '@terascope/data-types': 2.28.1(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       '@terascope/types': 2.25.0
       opensearch1: '@opensearch-project/opensearch@1.2.0(supports-color@8.1.1)'
       opensearch2: '@opensearch-project/opensearch@2.12.0(supports-color@8.1.1)'
@@ -5160,17 +5214,17 @@ snapshots:
       - supports-color
       - typescript
 
-  '@terascope/scripts@2.36.0(supports-color@8.1.1)(typescript@6.0.3)':
+  '@terascope/scripts@2.36.1(supports-color@8.1.1)(typescript@6.0.3)':
     dependencies:
       '@kubernetes/client-node': 2.0.2(supports-color@8.1.1)
-      '@terascope/core-utils': 2.28.0(supports-color@8.1.1)
+      '@terascope/core-utils': 2.28.1(supports-color@8.1.1)
       '@terascope/docker-compose-js': 2.3.0(supports-color@8.1.1)
       execa: 10.2.1
       fs-extra: 11.4.1
-      globby: 16.2.4
-      got: 16.2.0
+      globby: 17.0.0
+      got: 16.3.2
       ip: 2.0.1
-      js-yaml: 5.5.0
+      js-yaml: 5.6.1
       kafkajs: 2.2.4
       micromatch: 4.0.8
       mnemonist: 0.40.8
@@ -5185,7 +5239,7 @@ snapshots:
       typedoc: 0.28.20(typescript@6.0.3)
       typedoc-plugin-markdown: 4.14.1(typedoc@0.28.20(typescript@6.0.3))
       yaml: 2.9.1
-      yargs: 18.2.0
+      yargs: 18.2.1
     optionalDependencies:
       typescript: 6.0.3
     transitivePeerDependencies:
@@ -5196,19 +5250,19 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@terascope/sql-builder@0.6.0(supports-color@8.1.1)':
+  '@terascope/sql-builder@0.6.1(supports-color@8.1.1)':
     dependencies:
-      '@terascope/core-utils': 2.28.0(supports-color@8.1.1)
-      '@terascope/geo-utils': 2.28.0(supports-color@8.1.1)
-      '@terascope/ip-utils': 2.29.0(supports-color@8.1.1)
+      '@terascope/core-utils': 2.28.1(supports-color@8.1.1)
+      '@terascope/geo-utils': 2.28.1(supports-color@8.1.1)
+      '@terascope/ip-utils': 2.29.1(supports-color@8.1.1)
       '@terascope/types': 2.25.0
     transitivePeerDependencies:
       - supports-color
 
-  '@terascope/teraslice-state-storage@2.29.0(supports-color@8.1.1)':
+  '@terascope/teraslice-state-storage@2.29.1(supports-color@8.1.1)':
     dependencies:
-      '@terascope/core-utils': 2.28.0(supports-color@8.1.1)
-      '@terascope/elasticsearch-api': 5.29.0(supports-color@8.1.1)
+      '@terascope/core-utils': 2.28.1(supports-color@8.1.1)
+      '@terascope/elasticsearch-api': 5.29.1(supports-color@8.1.1)
       '@terascope/types': 2.25.0
     transitivePeerDependencies:
       - supports-color
@@ -5218,52 +5272,52 @@ snapshots:
       prom-client: 15.1.3
       zod: 4.6.7
 
-  '@turf/bbox-polygon@7.4.0':
+  '@turf/bbox-polygon@7.5.1':
     dependencies:
-      '@turf/helpers': 7.4.0
+      '@turf/helpers': 7.5.1
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
-  '@turf/bbox@7.4.0':
+  '@turf/bbox@7.5.1':
     dependencies:
-      '@turf/helpers': 7.4.0
-      '@turf/meta': 7.4.0
+      '@turf/helpers': 7.5.1
+      '@turf/meta': 7.5.1
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
-  '@turf/boolean-contains@7.4.0':
+  '@turf/boolean-contains@7.5.1':
     dependencies:
-      '@turf/bbox': 7.4.0
-      '@turf/boolean-point-in-polygon': 7.4.0
-      '@turf/boolean-point-on-line': 7.4.0
-      '@turf/helpers': 7.4.0
-      '@turf/invariant': 7.4.0
-      '@turf/line-split': 7.4.0
+      '@turf/bbox': 7.5.1
+      '@turf/boolean-point-in-polygon': 7.5.1
+      '@turf/boolean-point-on-line': 7.5.1
+      '@turf/helpers': 7.5.1
+      '@turf/invariant': 7.5.1
+      '@turf/line-split': 7.5.1
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
-  '@turf/boolean-disjoint@7.4.0':
+  '@turf/boolean-disjoint@7.5.1':
     dependencies:
-      '@turf/boolean-point-in-polygon': 7.4.0
-      '@turf/helpers': 7.4.0
-      '@turf/line-intersect': 7.4.0
-      '@turf/meta': 7.4.0
-      '@turf/polygon-to-line': 7.4.0
+      '@turf/boolean-point-in-polygon': 7.5.1
+      '@turf/helpers': 7.5.1
+      '@turf/line-intersect': 7.5.1
+      '@turf/meta': 7.5.1
+      '@turf/polygon-to-line': 7.5.1
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
-  '@turf/boolean-equal@7.4.0':
+  '@turf/boolean-equal@7.5.1':
     dependencies:
-      '@turf/clean-coords': 7.4.0
-      '@turf/helpers': 7.4.0
-      '@turf/invariant': 7.4.0
+      '@turf/clean-coords': 7.5.1
+      '@turf/helpers': 7.5.1
+      '@turf/invariant': 7.5.1
       '@types/geojson': 7946.0.16
       geojson-equality-ts: 1.0.2
       tslib: 2.8.1
 
-  '@turf/boolean-intersects@7.4.0':
+  '@turf/boolean-intersects@7.5.1':
     dependencies:
-      '@turf/boolean-disjoint': 7.4.0
+      '@turf/boolean-disjoint': 7.5.1
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
@@ -5275,64 +5329,77 @@ snapshots:
       point-in-polygon-hao: 1.2.4
       tslib: 2.8.1
 
-  '@turf/boolean-point-on-line@7.4.0':
+  '@turf/boolean-point-in-polygon@7.5.1':
     dependencies:
-      '@turf/helpers': 7.4.0
-      '@turf/invariant': 7.4.0
+      '@turf/helpers': 7.5.1
+      '@turf/invariant': 7.5.1
+      '@types/geojson': 7946.0.16
+      point-in-polygon-hao: 1.2.4
+      tslib: 2.8.1
+
+  '@turf/boolean-point-on-line@7.5.1':
+    dependencies:
+      '@turf/helpers': 7.5.1
+      '@turf/invariant': 7.5.1
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
-  '@turf/boolean-within@7.4.0':
+  '@turf/boolean-within@7.5.1':
     dependencies:
-      '@turf/boolean-contains': 7.4.0
+      '@turf/boolean-contains': 7.5.1
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
-  '@turf/circle@7.4.0':
+  '@turf/circle@7.5.1':
     dependencies:
-      '@turf/destination': 7.4.0
-      '@turf/helpers': 7.4.0
+      '@turf/destination': 7.5.1
+      '@turf/helpers': 7.5.1
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
-  '@turf/clean-coords@7.4.0':
+  '@turf/clean-coords@7.5.1':
     dependencies:
-      '@turf/boolean-point-on-line': 7.4.0
-      '@turf/helpers': 7.4.0
-      '@turf/invariant': 7.4.0
+      '@turf/boolean-point-on-line': 7.5.1
+      '@turf/helpers': 7.5.1
+      '@turf/invariant': 7.5.1
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
-  '@turf/clone@7.4.0':
+  '@turf/clone@7.5.1':
     dependencies:
-      '@turf/helpers': 7.4.0
+      '@turf/helpers': 7.5.1
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
-  '@turf/destination@7.4.0':
+  '@turf/destination@7.5.1':
     dependencies:
-      '@turf/helpers': 7.4.0
-      '@turf/invariant': 7.4.0
+      '@turf/helpers': 7.5.1
+      '@turf/invariant': 7.5.1
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
-  '@turf/distance@7.4.0':
+  '@turf/distance@7.5.1':
     dependencies:
-      '@turf/helpers': 7.4.0
-      '@turf/invariant': 7.4.0
+      '@turf/helpers': 7.5.1
+      '@turf/invariant': 7.5.1
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
-  '@turf/geojson-rbush@7.4.0':
+  '@turf/geojson-rbush@7.5.1':
     dependencies:
-      '@turf/bbox': 7.4.0
-      '@turf/helpers': 7.4.0
-      '@turf/meta': 7.4.0
+      '@turf/bbox': 7.5.1
+      '@turf/helpers': 7.5.1
+      '@turf/meta': 7.5.1
       '@types/geojson': 7946.0.16
       rbush: 3.0.1
       tslib: 2.8.1
 
   '@turf/helpers@7.4.0':
+    dependencies:
+      '@types/geojson': 7946.0.16
+      tslib: 2.8.1
+
+  '@turf/helpers@7.5.1':
     dependencies:
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
@@ -5343,77 +5410,83 @@ snapshots:
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
-  '@turf/line-intersect@7.4.0':
+  '@turf/invariant@7.5.1':
     dependencies:
-      '@turf/helpers': 7.4.0
+      '@turf/helpers': 7.5.1
+      '@types/geojson': 7946.0.16
+      tslib: 2.8.1
+
+  '@turf/line-intersect@7.5.1':
+    dependencies:
+      '@turf/helpers': 7.5.1
       '@types/geojson': 7946.0.16
       robust-predicates: 2.0.4
       tinyqueue: 2.0.3
       tslib: 2.8.1
 
-  '@turf/line-segment@7.4.0':
+  '@turf/line-segment@7.5.1':
     dependencies:
-      '@turf/helpers': 7.4.0
-      '@turf/invariant': 7.4.0
-      '@turf/meta': 7.4.0
+      '@turf/helpers': 7.5.1
+      '@turf/invariant': 7.5.1
+      '@turf/meta': 7.5.1
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
-  '@turf/line-split@7.4.0':
+  '@turf/line-split@7.5.1':
     dependencies:
-      '@turf/bbox': 7.4.0
-      '@turf/geojson-rbush': 7.4.0
-      '@turf/helpers': 7.4.0
-      '@turf/invariant': 7.4.0
-      '@turf/line-intersect': 7.4.0
-      '@turf/line-segment': 7.4.0
-      '@turf/meta': 7.4.0
-      '@turf/nearest-point-on-line': 7.4.0
-      '@turf/truncate': 7.4.0
+      '@turf/bbox': 7.5.1
+      '@turf/geojson-rbush': 7.5.1
+      '@turf/helpers': 7.5.1
+      '@turf/invariant': 7.5.1
+      '@turf/line-intersect': 7.5.1
+      '@turf/line-segment': 7.5.1
+      '@turf/meta': 7.5.1
+      '@turf/nearest-point-on-line': 7.5.1
+      '@turf/truncate': 7.5.1
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
-  '@turf/line-to-polygon@7.4.0':
+  '@turf/line-to-polygon@7.5.1':
     dependencies:
-      '@turf/bbox': 7.4.0
-      '@turf/clone': 7.4.0
-      '@turf/helpers': 7.4.0
-      '@turf/invariant': 7.4.0
+      '@turf/bbox': 7.5.1
+      '@turf/clone': 7.5.1
+      '@turf/helpers': 7.5.1
+      '@turf/invariant': 7.5.1
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
-  '@turf/meta@7.4.0':
+  '@turf/meta@7.5.1':
     dependencies:
-      '@turf/helpers': 7.4.0
+      '@turf/helpers': 7.5.1
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
-  '@turf/nearest-point-on-line@7.4.0':
+  '@turf/nearest-point-on-line@7.5.1':
     dependencies:
-      '@turf/distance': 7.4.0
-      '@turf/helpers': 7.4.0
-      '@turf/invariant': 7.4.0
-      '@turf/meta': 7.4.0
+      '@turf/distance': 7.5.1
+      '@turf/helpers': 7.5.1
+      '@turf/invariant': 7.5.1
+      '@turf/meta': 7.5.1
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
-  '@turf/polygon-to-line@7.4.0':
+  '@turf/polygon-to-line@7.5.1':
     dependencies:
-      '@turf/helpers': 7.4.0
-      '@turf/invariant': 7.4.0
+      '@turf/helpers': 7.5.1
+      '@turf/invariant': 7.5.1
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
-  '@turf/random@7.4.0':
+  '@turf/random@7.5.1':
     dependencies:
-      '@turf/helpers': 7.4.0
+      '@turf/helpers': 7.5.1
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
-  '@turf/truncate@7.4.0':
+  '@turf/truncate@7.5.1':
     dependencies:
-      '@turf/helpers': 7.4.0
-      '@turf/meta': 7.4.0
+      '@turf/helpers': 7.5.1
+      '@turf/meta': 7.5.1
       '@types/geojson': 7946.0.16
       tslib: 2.8.1
 
@@ -5511,15 +5584,15 @@ snapshots:
     dependencies:
       '@types/yargs-parser': 21.0.3
 
-  '@typescript-eslint/eslint-plugin@8.71.2(@typescript-eslint/parser@8.71.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
+  '@typescript-eslint/eslint-plugin@8.71.2(@typescript-eslint/parser@8.71.2(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
     dependencies:
       '@eslint-community/regexpp': 4.12.2
-      '@typescript-eslint/parser': 8.71.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/parser': 8.71.2(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       '@typescript-eslint/scope-manager': 8.71.2
-      '@typescript-eslint/type-utils': 8.71.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
-      '@typescript-eslint/utils': 8.71.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/type-utils': 8.71.2(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/utils': 8.71.2(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       '@typescript-eslint/visitor-keys': 8.71.2
-      eslint: 9.39.4(supports-color@8.1.1)
+      eslint: 9.39.5(supports-color@8.1.1)
       ignore: 7.0.8
       natural-compare: 1.4.0
       ts-api-utils: 2.5.0(typescript@6.0.3)
@@ -5527,14 +5600,14 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/parser@8.71.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
+  '@typescript-eslint/parser@8.71.2(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
     dependencies:
       '@typescript-eslint/scope-manager': 8.71.2
       '@typescript-eslint/types': 8.71.2
       '@typescript-eslint/typescript-estree': 8.71.2(supports-color@8.1.1)(typescript@6.0.3)
       '@typescript-eslint/visitor-keys': 8.71.2
       debug: 4.4.3(supports-color@8.1.1)
-      eslint: 9.39.4(supports-color@8.1.1)
+      eslint: 9.39.5(supports-color@8.1.1)
       typescript: 6.0.3
     transitivePeerDependencies:
       - supports-color
@@ -5557,13 +5630,13 @@ snapshots:
     dependencies:
       typescript: 6.0.3
 
-  '@typescript-eslint/type-utils@8.71.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
+  '@typescript-eslint/type-utils@8.71.2(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
     dependencies:
       '@typescript-eslint/types': 8.71.2
       '@typescript-eslint/typescript-estree': 8.71.2(supports-color@8.1.1)(typescript@6.0.3)
-      '@typescript-eslint/utils': 8.71.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/utils': 8.71.2(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       debug: 4.4.3(supports-color@8.1.1)
-      eslint: 9.39.4(supports-color@8.1.1)
+      eslint: 9.39.5(supports-color@8.1.1)
       ts-api-utils: 2.5.0(typescript@6.0.3)
       typescript: 6.0.3
     transitivePeerDependencies:
@@ -5586,13 +5659,13 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/utils@8.71.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
+  '@typescript-eslint/utils@8.71.2(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
     dependencies:
-      '@eslint-community/eslint-utils': 4.10.1(eslint@9.39.4(supports-color@8.1.1))
+      '@eslint-community/eslint-utils': 4.10.1(eslint@9.39.5(supports-color@8.1.1))
       '@typescript-eslint/scope-manager': 8.71.2
       '@typescript-eslint/types': 8.71.2
       '@typescript-eslint/typescript-estree': 8.71.2(supports-color@8.1.1)(typescript@6.0.3)
-      eslint: 9.39.4(supports-color@8.1.1)
+      eslint: 9.39.5(supports-color@8.1.1)
       typescript: 6.0.3
     transitivePeerDependencies:
       - supports-color
@@ -6342,17 +6415,17 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-module-utils@2.14.0(@typescript-eslint/parser@8.71.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint-import-resolver-node@0.3.10(supports-color@8.1.1))(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1):
+  eslint-module-utils@2.14.0(@typescript-eslint/parser@8.71.2(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint-import-resolver-node@0.3.10(supports-color@8.1.1))(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
       debug: 3.2.7(supports-color@8.1.1)
     optionalDependencies:
-      '@typescript-eslint/parser': 8.71.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
-      eslint: 9.39.4(supports-color@8.1.1)
+      '@typescript-eslint/parser': 8.71.2(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      eslint: 9.39.5(supports-color@8.1.1)
       eslint-import-resolver-node: 0.3.10(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.71.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1):
+  eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.71.2(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
       '@rtsao/scc': 1.1.0
       array-includes: 3.1.9
@@ -6361,9 +6434,9 @@ snapshots:
       array.prototype.flatmap: 1.3.3
       debug: 3.2.7(supports-color@8.1.1)
       doctrine: 2.1.0
-      eslint: 9.39.4(supports-color@8.1.1)
+      eslint: 9.39.5(supports-color@8.1.1)
       eslint-import-resolver-node: 0.3.10(supports-color@8.1.1)
-      eslint-module-utils: 2.14.0(@typescript-eslint/parser@8.71.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint-import-resolver-node@0.3.10(supports-color@8.1.1))(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)
+      eslint-module-utils: 2.14.0(@typescript-eslint/parser@8.71.2(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint-import-resolver-node@0.3.10(supports-color@8.1.1))(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)
       hasown: 2.0.4
       is-core-module: 2.16.2
       is-glob: 4.0.3
@@ -6375,30 +6448,30 @@ snapshots:
       string.prototype.trimend: 1.0.10
       tsconfig-paths: 3.15.0
     optionalDependencies:
-      '@typescript-eslint/parser': 8.71.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/parser': 8.71.2(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
     transitivePeerDependencies:
       - eslint-import-resolver-typescript
       - eslint-import-resolver-webpack
       - supports-color
 
-  eslint-plugin-jest-dom@5.5.0(eslint@9.39.4(supports-color@8.1.1)):
+  eslint-plugin-jest-dom@5.5.0(eslint@9.39.5(supports-color@8.1.1)):
     dependencies:
       '@babel/runtime': 7.29.7
-      eslint: 9.39.4(supports-color@8.1.1)
+      eslint: 9.39.5(supports-color@8.1.1)
       requireindex: 1.2.0
 
-  eslint-plugin-jest@29.16.6(@typescript-eslint/eslint-plugin@8.71.2(@typescript-eslint/parser@8.71.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.4(supports-color@8.1.1))(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3):
+  eslint-plugin-jest@29.16.11(@typescript-eslint/eslint-plugin@8.71.2(@typescript-eslint/parser@8.71.2(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.5(supports-color@8.1.1))(jest@30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3):
     dependencies:
-      '@typescript-eslint/utils': 8.71.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
-      eslint: 9.39.4(supports-color@8.1.1)
+      '@typescript-eslint/utils': 8.71.2(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      eslint: 9.39.5(supports-color@8.1.1)
     optionalDependencies:
-      '@typescript-eslint/eslint-plugin': 8.71.2(@typescript-eslint/parser@8.71.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/eslint-plugin': 8.71.2(@typescript-eslint/parser@8.71.2(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       jest: 30.5.2(@types/node@26.6.12)(node-notifier@10.0.1)(supports-color@8.1.1)
       typescript: 6.0.3
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-jsx-a11y@6.10.2(eslint@9.39.4(supports-color@8.1.1)):
+  eslint-plugin-jsx-a11y@6.10.2(eslint@9.39.5(supports-color@8.1.1)):
     dependencies:
       aria-query: 5.3.2
       array-includes: 3.1.9
@@ -6408,7 +6481,7 @@ snapshots:
       axobject-query: 4.1.0
       damerau-levenshtein: 1.0.8
       emoji-regex: 9.2.2
-      eslint: 9.39.4(supports-color@8.1.1)
+      eslint: 9.39.5(supports-color@8.1.1)
       hasown: 2.0.4
       jsx-ast-utils: 3.3.5
       language-tags: 1.0.9
@@ -6417,11 +6490,11 @@ snapshots:
       safe-regex-test: 1.1.0
       string.prototype.includes: 2.0.1
 
-  eslint-plugin-react-hooks@5.2.0(eslint@9.39.4(supports-color@8.1.1)):
+  eslint-plugin-react-hooks@5.2.0(eslint@9.39.5(supports-color@8.1.1)):
     dependencies:
-      eslint: 9.39.4(supports-color@8.1.1)
+      eslint: 9.39.5(supports-color@8.1.1)
 
-  eslint-plugin-react@7.37.5(eslint@9.39.4(supports-color@8.1.1)):
+  eslint-plugin-react@7.37.5(eslint@9.39.5(supports-color@8.1.1)):
     dependencies:
       array-includes: 3.1.9
       array.prototype.findlast: 1.2.5
@@ -6429,7 +6502,7 @@ snapshots:
       array.prototype.tosorted: 1.1.4
       doctrine: 2.1.0
       es-iterator-helpers: 1.4.0
-      eslint: 9.39.4(supports-color@8.1.1)
+      eslint: 9.39.5(supports-color@8.1.1)
       estraverse: 5.3.0
       hasown: 2.0.4
       jsx-ast-utils: 3.3.5
@@ -6443,11 +6516,11 @@ snapshots:
       string.prototype.matchall: 4.1.0
       string.prototype.repeat: 1.0.0
 
-  eslint-plugin-testing-library@7.16.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3):
+  eslint-plugin-testing-library@7.16.3(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3):
     dependencies:
       '@typescript-eslint/scope-manager': 8.71.2
-      '@typescript-eslint/utils': 8.71.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
-      eslint: 9.39.4(supports-color@8.1.1)
+      '@typescript-eslint/utils': 8.71.2(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      eslint: 9.39.5(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
       - typescript
@@ -6472,6 +6545,45 @@ snapshots:
       '@eslint/core': 0.17.0
       '@eslint/eslintrc': 3.3.5(supports-color@8.1.1)
       '@eslint/js': 9.39.4
+      '@eslint/plugin-kit': 0.4.1
+      '@humanfs/node': 0.16.7
+      '@humanwhocodes/module-importer': 1.0.1
+      '@humanwhocodes/retry': 0.4.3
+      '@types/estree': 1.0.8
+      ajv: 6.14.0
+      chalk: 4.1.2
+      cross-spawn: 7.0.6
+      debug: 4.4.3(supports-color@8.1.1)
+      escape-string-regexp: 4.0.0
+      eslint-scope: 8.4.0
+      eslint-visitor-keys: 4.2.1
+      espree: 10.4.0
+      esquery: 1.7.0
+      esutils: 2.0.3
+      fast-deep-equal: 3.1.3
+      file-entry-cache: 8.0.0
+      find-up: 5.0.0
+      glob-parent: 6.0.2
+      ignore: 5.3.2
+      imurmurhash: 0.1.4
+      is-glob: 4.0.3
+      json-stable-stringify-without-jsonify: 1.0.1
+      lodash.merge: 4.6.2
+      minimatch: 3.1.5
+      natural-compare: 1.4.0
+      optionator: 0.9.4
+    transitivePeerDependencies:
+      - supports-color
+
+  eslint@9.39.5(supports-color@8.1.1):
+    dependencies:
+      '@eslint-community/eslint-utils': 4.10.1(eslint@9.39.5(supports-color@8.1.1))
+      '@eslint-community/regexpp': 4.12.2
+      '@eslint/config-array': 0.21.2(supports-color@8.1.1)
+      '@eslint/config-helpers': 0.4.2
+      '@eslint/core': 0.17.0
+      '@eslint/eslintrc': 3.3.7(supports-color@8.1.1)
+      '@eslint/js': 9.39.5
       '@eslint/plugin-kit': 0.4.1
       '@humanfs/node': 0.16.7
       '@humanwhocodes/module-importer': 1.0.1
@@ -6784,22 +6896,21 @@ snapshots:
 
   globals@14.0.0: {}
 
-  globals@17.14.0: {}
+  globals@17.15.0: {}
 
   globalthis@1.0.4:
     dependencies:
       define-properties: 1.2.1
       gopd: 1.2.0
 
-  globby@16.2.4:
+  globby@17.0.0:
     dependencies:
       '@sindresorhus/merge-streams': 4.0.0
       fast-glob: 3.3.3
-      ignore: 7.0.8
+      ignore: 7.0.17
       is-path-inside: 4.0.0
       micromatch: 4.0.8
-      slash: 5.1.0
-      unicorn-magic: 0.4.0
+      unicorn-magic: 0.4.1
 
   gopd@1.2.0: {}
 
@@ -6819,6 +6930,19 @@ snapshots:
       uint8array-extras: 1.5.0
 
   got@16.2.0:
+    dependencies:
+      '@sindresorhus/is': 8.1.0
+      byte-counter: 0.1.0
+      cacheable-request: 13.0.19
+      chunk-data: 0.1.0
+      decompress-response: 10.0.0
+      keyv: 5.6.0
+      lowercase-keys: 4.0.1
+      responselike: 4.0.2
+      type-fest: 5.10.0
+      uint8array-extras: 1.6.0
+
+  got@16.3.2:
     dependencies:
       '@sindresorhus/is': 8.1.0
       byte-counter: 0.1.0
@@ -6892,6 +7016,8 @@ snapshots:
   ieee754@1.2.1: {}
 
   ignore@5.3.2: {}
+
+  ignore@7.0.17: {}
 
   ignore@7.0.8: {}
 
@@ -7513,7 +7639,15 @@ snapshots:
     dependencies:
       argparse: 2.0.1
 
+  js-yaml@4.3.3:
+    dependencies:
+      argparse: 2.0.1
+
   js-yaml@5.5.0:
+    dependencies:
+      argparse: 3.0.4
+
+  js-yaml@5.6.1:
     dependencies:
       argparse: 3.0.4
 
@@ -7881,7 +8015,7 @@ snapshots:
     dependencies:
       p-limit: 3.1.0
 
-  p-map@7.1.1: {}
+  p-map@7.1.2: {}
 
   p-try@1.0.0: {}
 
@@ -8276,8 +8410,6 @@ snapshots:
 
   slash@3.0.0: {}
 
-  slash@5.1.0: {}
-
   slice-source@0.4.1: {}
 
   smart-buffer@4.2.0: {}
@@ -8498,19 +8630,19 @@ snapshots:
       - bare-abort-controller
       - react-native-b4a
 
-  teraslice-client-js@2.28.0(supports-color@8.1.1):
+  teraslice-client-js@2.28.1(supports-color@8.1.1):
     dependencies:
-      '@terascope/core-utils': 2.28.0(supports-color@8.1.1)
+      '@terascope/core-utils': 2.28.1(supports-color@8.1.1)
       '@terascope/types': 2.25.0
       auto-bind: 5.0.1
-      got: 16.2.0
+      got: 16.3.2
     transitivePeerDependencies:
       - supports-color
 
-  teraslice-test-harness@2.31.0(supports-color@8.1.1):
+  teraslice-test-harness@2.31.1(supports-color@8.1.1):
     dependencies:
       '@terascope/fetch-github-release': 2.4.0(supports-color@8.1.1)
-      '@terascope/job-components': 2.30.0(supports-color@8.1.1)
+      '@terascope/job-components': 2.30.1(supports-color@8.1.1)
       fs-extra: 11.4.1
     transitivePeerDependencies:
       - supports-color
@@ -8648,13 +8780,13 @@ snapshots:
       typescript: 6.0.3
       yaml: 2.9.1
 
-  typescript-eslint@8.71.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3):
+  typescript-eslint@8.71.2(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3):
     dependencies:
-      '@typescript-eslint/eslint-plugin': 8.71.2(@typescript-eslint/parser@8.71.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
-      '@typescript-eslint/parser': 8.71.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/eslint-plugin': 8.71.2(@typescript-eslint/parser@8.71.2(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/parser': 8.71.2(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       '@typescript-eslint/typescript-estree': 8.71.2(supports-color@8.1.1)(typescript@6.0.3)
-      '@typescript-eslint/utils': 8.71.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
-      eslint: 9.39.4(supports-color@8.1.1)
+      '@typescript-eslint/utils': 8.71.2(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      eslint: 9.39.5(supports-color@8.1.1)
       typescript: 6.0.3
     transitivePeerDependencies:
       - supports-color
@@ -8683,7 +8815,7 @@ snapshots:
 
   unicorn-magic@0.3.0: {}
 
-  unicorn-magic@0.4.0: {}
+  unicorn-magic@0.4.1: {}
 
   universalify@2.0.1: {}
 
@@ -8818,11 +8950,11 @@ snapshots:
 
   ws@8.21.3: {}
 
-  xlucene-parser@2.29.0(supports-color@8.1.1):
+  xlucene-parser@2.29.1(supports-color@8.1.1):
     dependencies:
-      '@terascope/core-utils': 2.28.0(supports-color@8.1.1)
-      '@terascope/geo-utils': 2.28.0(supports-color@8.1.1)
-      '@terascope/ip-utils': 2.29.0(supports-color@8.1.1)
+      '@terascope/core-utils': 2.28.1(supports-color@8.1.1)
+      '@terascope/geo-utils': 2.28.1(supports-color@8.1.1)
+      '@terascope/ip-utils': 2.29.1(supports-color@8.1.1)
       '@terascope/types': 2.25.0
       peggy: 5.1.1
     transitivePeerDependencies:
@@ -8849,6 +8981,15 @@ snapshots:
       yargs-parser: 21.1.1
 
   yargs@18.2.0:
+    dependencies:
+      cliui: 9.0.1
+      escalade: 3.2.0
+      get-caller-file: 2.0.5
+      string-width: 8.2.2
+      y18n: 5.0.8
+      yargs-parser: 22.0.0
+
+  yargs@18.2.1:
     dependencies:
       cliui: 9.0.1
       escalade: 3.2.0
